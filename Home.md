@@ -1,5 +1,6 @@
 ## 도서관 이용정보 관리 시스템에 오신 여러분을 환영합니다!!
 
+![literature-gc1a6bb9b7_1920](https://user-images.githubusercontent.com/90015973/237007954-b5a298f5-9567-4525-957d-b8c7cb13a316.jpg)
 
 c언어로 도서관 이용방식을 구현해보았습니다.
 
