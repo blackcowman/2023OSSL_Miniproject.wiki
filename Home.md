@@ -7,7 +7,7 @@ c언어로 도서관 이용방식을 구현해보았습니다.
 
 ### 목차
 
-0. [Home](https://github.com/blackcowman/2023OSSL_Miniproject/wiki/)
+#### 0. [Home](https://github.com/blackcowman/2023OSSL_Miniproject/wiki/)
 
 
 ### 1. 서비스
