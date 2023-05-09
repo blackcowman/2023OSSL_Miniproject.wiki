@@ -32,9 +32,9 @@ c언어로 도서관 이용방식을 구현해보았습니다.
 
 ##### Who Are We
 
-소병찬 (sbc)
+[소병찬 (sbc)](https://github.com/blackcowman)
 
-양수민 (ysm)
+[양수민 (ysm)](https://github.com/218004300)
 
 
 
